@@ -1,0 +1,13 @@
+Reading text on the phone uses PP-OCRv6 small by PaddlePaddle (Apache License 2.0), tuned on
+manga by fumetodev: https://huggingface.co/fumetodev/PP-OCRv6_small_rec_manga
+It runs on ONNX Runtime by Microsoft (MIT License).
+app/src/main/assets/ppocrv6_letters.txt is the list of characters that belongs to that model.
+
+Reading Korean text on the phone uses korean_PP-OCRv5_mobile_rec_onnx by PaddlePaddle (Apache License 2.0):
+https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx
+app/src/main/assets/korean_ppocrv5_letters.txt is the list of characters that belongs to that model.
+
+Display typography uses a subset of Dela Gothic One (SIL Open Font License 1.1):
+Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic)
+app/src/main/res/font/dela_gothic_one.ttf contains Basic Latin, Vietnamese letters, punctuation and 訳.
+License text: https://openfontlicense.org
